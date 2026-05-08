@@ -1,0 +1,122 @@
+/* playfair-display-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/playfair-display-v40-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* playfair-display-900italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 900;
+  src: url('../fonts/playfair-display-v40-latin-900italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+html, body {
+    font-family: 'Playfair Display', serif;
+}
+
+
+    .parallax-header { 
+        height: 100vh; 
+        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('business.png');
+        background-attachment: fixed;
+        background-size: cover;
+        background-position: top;
+        background-repeat: no-repeat;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: rgb(255, 255, 255); 
+        text-shadow: 2px 2px 4px black;
+        }
+      
+
+    body {
+        background-color: #e9eaeb;
+        margin: 0;
+        }
+
+    .card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px); 
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    transition: all 0.4s ease;
+        }
+
+    .card {
+    background: transparent; 
+    border: none;
+    margin-bottom: 80px; 
+        }
+
+    .card-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-top: 25px;
+    letter-spacing: -1px; 
+        }
+
+    .card-text {
+    font-size: 1.1rem;
+    color: #666;
+    max-width: 500px; 
+        }
+
+    h5 {
+        color: #000000;
+        text-align: center;
+        }
+
+.project {
+    padding: 100px 0;
+    position: relative;
+    background-image: 
+        linear-gradient(to right, rgba(0, 0, 0, 0.1) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.1) 1px, transparent 1px);
+    background-size: 40px 40px; 
+    background-color: #dcdcdc; 
+    border-top: 1px solid rgba(0,0,0,0.05);
+}
+
+
+.card-text {
+     text-align: center;
+}
+
+.btn btn-outline-secondary {
+    display: block;
+    margin: 10px auto; 
+}
+
+html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 80px; }
+
+    
+.navbar {
+    background-color: transparent ;
+    transition: all 0.4s ease-in-out; 
+    padding: 20px 0;
+    }
+
+.nav-link, .navbar-brand {
+    color: white ;
+    transition: color 0.4s;
+    }
+
+.navbar.scrolled {
+    background-color: rgb(228, 228, 228); 
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 10px 0;
+    }
+
+.navbar.scrolled .nav-link, 
+.navbar.scrolled .navbar-brand {
+    color: black ; 
+    }
